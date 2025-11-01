@@ -1,0 +1,12 @@
+Flask
+transformers
+pandas
+joblib
+SQLAlchemy
+requests
+openai
+Flask-Cors
+psycopg2-binary
+scikit-learn==1.5.1
+torch
+gunicorn==20.1.0

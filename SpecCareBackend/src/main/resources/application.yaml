@@ -1,0 +1,12 @@
+#server:
+#  port: 8888
+#spring:
+#  datasource:
+#      url: jdbc:postgresql://localhost:5432/specCareDB
+#      username: postgres
+#      password: 7852686
+#  jpa:
+#    show-sql: true
+#    hibernate:
+#      ddl-auto: update
+#      generate-ddl: true
