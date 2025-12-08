@@ -3,6 +3,8 @@
 SpecCare is a comprehensive **web-based platform** designed to connect **autism specialists, individuals with autism, and their families** through a centralized, secure, and user-friendly system.  
 The project aims to improve access to therapy, expert guidance, community support, and resources for the autism community in Bangladesh.
 
+🎥 **Project Demo Video:**  
+👉 https://youtu.be/BJJPRPHANAk
 ---
 
 ## 🌟 Project Overview
